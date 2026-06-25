@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ventas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>🥛Dulce Tradición</h2>
+
+<ul>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="compras.html">Compras</a></li>
+<li><a href="produccion.html">Producción</a></li>
+<li><a href="ventas.html">Ventas</a></li>
+<li><a href="clientes.html">Clientes</a></li>
+<li><a href="reportes.html">Reportes</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Ventas</h1>
+
+<input
+type="text"
+id="cliente"
+placeholder="Nombre del cliente">
+
+<input
+type="number"
+id="cantidadVenta"
+placeholder="Cantidad">
+
+<select id="medioPago">
+<option>Efectivo</option>
+<option>Nequi</option>
+<option>Daviplata</option>
+<option>Transferencia</option>
+<option>Debe</option>
+</select>
+
+<button onclick="guardarVenta()">
+Guardar Venta
+</button>
+
+<h2>Historial de Ventas</h2>
+
+<table>
+<thead>
+<tr>
+<th>Fecha</th>
+<th>Cliente</th>
+<th>Cantidad</th>
+<th>Valor</th>
+<th>Pago</th>
+<th>Acciones</th>  <!-- ← AGREGAR ESTO -->
+</tr>
+</thead>
+
+<tbody id="tablaVentas">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html><script>
+  document.querySelectorAll('.sidebar a').forEach(a => {
+    if(a.href === window.location.href) a.classList.add('active');
+  });
+</script>

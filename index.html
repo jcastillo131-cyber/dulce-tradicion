@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Control Arroz con Leche</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>🥛Dulce Tradición</h2>
+  <ul>
+    <li><a href="index.html" class="active">Dashboard</a></li>
+    <li><a href="compras.html">Compras</a></li>
+    <li><a href="produccion.html">Producción</a></li>
+    <li><a href="ventas.html">Ventas</a></li>
+    <li><a href="clientes.html">Clientes</a></li>
+    <li><a href="reportes.html">Reportes</a></li>
+  </ul>
+</div>
+
+<div class="main">
+
+  <div class="page-header">
+    <h1>Dashboard</h1>
+    <p>Resumen general del negocio</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon icon-blue">📈</div>
+      <h3>Ventas totales</h3>
+      <p id="ventasHoy">$0</p>
+    </div>
+    <div class="card">
+      <div class="card-icon icon-green">💰</div>
+      <h3>Ganancia</h3>
+      <p id="ganancia">$0</p>
+    </div>
+    <div class="card">
+      <div class="card-icon icon-amber">⏳</div>
+      <h3>Por cobrar</h3>
+      <p id="cobrar">$0</p>
+    </div>
+    <div class="card">
+      <div class="card-icon icon-purple">📦</div>
+      <h3>Inventario</h3>
+      <p id="inventario">0</p>
+    </div>
+  </div>
+
+  <div class="graficos">
+    <div class="grafico-card">
+      <h3>Ventas por cliente</h3>
+      <p class="chart-sub">Acumulado total</p>
+      <canvas id="graficoVentas"></canvas>
+    </div>
+    <div class="grafico-card">
+      <h3>Métodos de pago</h3>
+      <p class="chart-sub">Distribución de ventas</p>
+      <canvas id="graficoPagos"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html><script>
+  document.querySelectorAll('.sidebar a').forEach(a => {
+    if(a.href === window.location.href) a.classList.add('active');
+  });
+</script>

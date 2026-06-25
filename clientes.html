@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Clientes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>🥛Dulce Tradición</h2>
+<ul>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="compras.html">Compras</a></li>
+<li><a href="produccion.html">Producción</a></li>
+<li><a href="ventas.html">Ventas</a></li>
+<li><a href="clientes.html">Clientes</a></li>
+<li><a href="reportes.html">Reportes</a></li>
+</ul>
+</div>
+
+<div class="main">
+
+<h1>Clientes</h1>
+
+<table>
+<thead>
+<tr>
+<th>Cliente</th>
+<th>Total Compras</th>
+<th>Total Pagado</th>
+<th>Total Debe</th>
+</tr>
+</thead>
+<tbody id="tablaClientes"></tbody>
+</table>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html><script>
+  document.querySelectorAll('.sidebar a').forEach(a => {
+    if(a.href === window.location.href) a.classList.add('active');
+  });
+</script>

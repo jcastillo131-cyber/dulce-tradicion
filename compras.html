@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Compras</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>🥛Dulce Tradición</h2>
+
+<ul>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="compras.html">Compras</a></li>
+<li><a href="produccion.html">Producción</a></li>
+<li><a href="ventas.html">Ventas</a></li>
+<li><a href="clientes.html">Clientes</a></li>
+<li><a href="reportes.html">Reportes</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Compras</h1>
+
+<input type="date" id="fechaCompra">
+
+<input
+type="text"
+id="producto"
+placeholder="Producto">
+
+<input
+type="number"
+id="cantidad"
+placeholder="Cantidad">
+
+<input
+type="number"
+id="valor"
+placeholder="Valor">
+
+<button onclick="guardarCompra()">
+Guardar Compra
+</button>
+
+<h2>Historial</h2>
+
+<table>
+<thead>
+<tr>
+<th>Fecha</th>
+<th>Producto</th>
+<th>Cantidad</th>
+<th>Valor</th>
+<th>Acciones</th>
+</tr>
+</thead>
+
+<tbody id="tablaCompras">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html><script>
+  document.querySelectorAll('.sidebar a').forEach(a => {
+    if(a.href === window.location.href) a.classList.add('active');
+  });
+</script>
